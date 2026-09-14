@@ -1,0 +1,4 @@
+module CNIOWASI {
+    umbrella header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/checkouts/swift-nio/Sources/CNIOWASI/include/CNIOWASI.h"
+    export *
+}

@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/ConsoleDemo.build/master.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/Sources/ConsoleDemo/main.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/ConsoleDemo.build/main.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/ConsoleDemo.build/main.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/ConsoleDemo.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/ConsoleDemo.build/main.swiftdeps"
+  }
+}

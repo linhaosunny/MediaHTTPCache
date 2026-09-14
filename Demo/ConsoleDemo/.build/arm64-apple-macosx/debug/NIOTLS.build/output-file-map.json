@@ -1,0 +1,35 @@
+{
+  "": {
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/master.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOTLS/ApplicationProtocolNegotiationHandler.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ApplicationProtocolNegotiationHandler.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ApplicationProtocolNegotiationHandler.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ApplicationProtocolNegotiationHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ApplicationProtocolNegotiationHandler.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOTLS/NIOTypedApplicationProtocolNegotiationHandler.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/NIOTypedApplicationProtocolNegotiationHandler.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/NIOTypedApplicationProtocolNegotiationHandler.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/NIOTypedApplicationProtocolNegotiationHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/NIOTypedApplicationProtocolNegotiationHandler.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOTLS/ProtocolNegotiationHandlerStateMachine.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ProtocolNegotiationHandlerStateMachine.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ProtocolNegotiationHandlerStateMachine.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ProtocolNegotiationHandlerStateMachine~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/ProtocolNegotiationHandlerStateMachine.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOTLS/SNIHandler.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/SNIHandler.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/SNIHandler.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/SNIHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/SNIHandler.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOTLS/TLSEvents.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/TLSEvents.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/TLSEvents.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/TLSEvents~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOTLS.build/TLSEvents.swiftdeps"
+  }
+}

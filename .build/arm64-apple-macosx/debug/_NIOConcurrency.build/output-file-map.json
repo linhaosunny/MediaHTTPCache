@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/_NIOConcurrency.build/master.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/checkouts/swift-nio/Sources/_NIOConcurrency/Empty.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/_NIOConcurrency.build/Empty.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/_NIOConcurrency.build/Empty.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/_NIOConcurrency.build/Empty~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/_NIOConcurrency.build/Empty.swiftdeps"
+  }
+}

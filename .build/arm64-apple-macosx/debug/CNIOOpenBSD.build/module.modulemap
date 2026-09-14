@@ -1,0 +1,4 @@
+module CNIOOpenBSD {
+    umbrella header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/checkouts/swift-nio/Sources/CNIOOpenBSD/include/CNIOOpenBSD.h"
+    export *
+}

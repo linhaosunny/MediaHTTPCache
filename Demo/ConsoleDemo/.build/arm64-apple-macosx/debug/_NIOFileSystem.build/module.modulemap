@@ -1,0 +1,4 @@
+module _NIOFileSystem {
+    header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/_NIOFileSystem.build/_NIOFileSystem-Swift.h"
+    requires objc
+}

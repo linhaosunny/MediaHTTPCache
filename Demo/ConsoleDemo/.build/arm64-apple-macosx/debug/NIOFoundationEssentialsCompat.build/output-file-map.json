@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/master.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOFoundationEssentialsCompat/ByteBuffer-foundation.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/ByteBuffer-foundation.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/ByteBuffer-foundation.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/ByteBuffer-foundation~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/ByteBuffer-foundation.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/checkouts/swift-nio/Sources/NIOFoundationEssentialsCompat/Codable+ByteBuffer.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/Codable+ByteBuffer.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/Codable+ByteBuffer.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/Codable+ByteBuffer~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/NIOFoundationEssentialsCompat.build/Codable+ByteBuffer.swiftdeps"
+  }
+}

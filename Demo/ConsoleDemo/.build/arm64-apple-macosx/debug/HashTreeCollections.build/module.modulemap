@@ -1,0 +1,4 @@
+module HashTreeCollections {
+    header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/HashTreeCollections.build/HashTreeCollections-Swift.h"
+    requires objc
+}

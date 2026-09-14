@@ -1,0 +1,155 @@
+{
+  "": {
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/master.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/ByteRange.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ByteRange.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ByteRange.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ByteRange~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ByteRange.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/CacheError.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheError.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheError.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheError~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheError.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/FileHandleCompat.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileHandleCompat.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileHandleCompat.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileHandleCompat~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileHandleCompat.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/Log.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Log.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Log.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Log~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Log.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/PathStore.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/PathStore.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/PathStore.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/PathStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/PathStore.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Core/URLKeyCoder.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/URLKeyCoder.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/URLKeyCoder.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/URLKeyCoder~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/URLKeyCoder.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Download/Downloader.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Downloader.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Downloader.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Downloader~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/Downloader.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/MediaHTTPCache.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/MediaHTTPCache.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/MediaHTTPCache.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/MediaHTTPCache~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/MediaHTTPCache.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Server/HLSProxyTask.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/HLSProxyTask.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/HLSProxyTask.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/HLSProxyTask~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/HLSProxyTask.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Server/ProxyHTTPHandler.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyHTTPHandler.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyHTTPHandler.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyHTTPHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyHTTPHandler.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Server/ProxyServer.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyServer.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyServer.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyServer~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/ProxyServer.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheItem.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheItem.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheItem.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheItem.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheStorage.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheStorage.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheStorage.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheStorage~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheStorage.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheUnit.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnit.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnit.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnit~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnit.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheUnitItem.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitItem.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitItem.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitItem.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheUnitPool.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitPool.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitPool.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitPool~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitPool.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/CacheUnitStore.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitStore.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitStore.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/CacheUnitStore.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataLoader.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataLoader.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataLoader.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataLoader~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataLoader.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataReader.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataReader.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataReader.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataReader~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataReader.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataRequest.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataRequest.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataRequest.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataRequest.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataResponse.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataResponse.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataResponse.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataResponse~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataResponse.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataSource.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSource.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSource.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSource.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/DataSourceManager.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSourceManager.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSourceManager.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSourceManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/DataSourceManager.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/FileSource.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileSource.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileSource.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/FileSource.swiftdeps"
+  },
+  "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Sources/MediaHTTPCache/Storage/NetworkSource.swift": {
+    "dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/NetworkSource.d",
+    "object": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/NetworkSource.swift.o",
+    "swiftmodule": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/NetworkSource~partial.swiftmodule",
+    "swift-dependencies": "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/MediaHTTPCache.build/NetworkSource.swiftdeps"
+  }
+}

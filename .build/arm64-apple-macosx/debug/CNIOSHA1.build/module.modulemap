@@ -1,0 +1,4 @@
+module CNIOSHA1 {
+    umbrella header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/checkouts/swift-nio/Sources/CNIOSHA1/include/CNIOSHA1.h"
+    export *
+}

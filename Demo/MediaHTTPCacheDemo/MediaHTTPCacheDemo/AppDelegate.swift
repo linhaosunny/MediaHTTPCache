@@ -1,0 +1,56 @@
+//
+//  AppDelegate.swift
+//  MediaHTTPCacheDemo
+//
+//  Swift version of the KTVHTTPCacheDemo AppDelegate.
+//
+
+import UIKit
+import MediaHTTPCache
+
+@main
+final class AppDelegate: UIResponder, UIApplicationDelegate {
+
+    var window: UIWindow?
+
+    func application(_ application: UIApplication,
+                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        setupHTTPCache()
+
+        window = UIWindow(frame: UIScreen.main.bounds)
+        let tabBarController = UITabBarController()
+        let tabs: [(title: String, icon: String, controller: UIViewController)] = [
+            ("Media", "play.circle", MediaListViewController()),
+            ("Preload", "arrow.down.circle", PreloadViewController()),
+            ("Cache", "externaldrive", CacheListViewController()),
+        ]
+        tabBarController.viewControllers = tabs.map { tab in
+            let controller = UINavigationController(rootViewController: tab.controller)
+            controller.tabBarItem.title = tab.title
+            controller.tabBarItem.image = UIImage(systemName: tab.icon)
+            return controller
+        }
+        window?.rootViewController = tabBarController
+        window?.makeKeyAndVisible()
+        return true
+    }
+
+    private func setupHTTPCache() {
+        MediaHTTPCache.logSetConsoleEnabled(true)
+        do {
+            try MediaHTTPCache.proxyStart()
+            print("Proxy Start Success")
+        } catch {
+            print("Proxy Start Failure, \(error)")
+        }
+        // Drop volatile query parameters here so unstable URLs share one cache.
+        MediaHTTPCache.encodeSetURLConverter { url in
+            print("URL Filter received URL : \(url)")
+            return url
+        }
+        MediaHTTPCache.downloadSetUnacceptableContentTypeHandler { url, contentType in
+            print("Unsupported Content-Type Filter received URL : \(url), \(contentType)")
+            return false
+        }
+    }
+}

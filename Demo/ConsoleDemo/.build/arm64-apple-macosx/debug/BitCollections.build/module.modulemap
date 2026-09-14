@@ -1,0 +1,4 @@
+module BitCollections {
+    header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/Demo/ConsoleDemo/.build/arm64-apple-macosx/debug/BitCollections.build/BitCollections-Swift.h"
+    requires objc
+}

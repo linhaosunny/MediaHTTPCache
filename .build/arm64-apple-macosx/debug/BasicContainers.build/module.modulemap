@@ -1,0 +1,4 @@
+module BasicContainers {
+    header "/Users/musk/Desktop/MediaHTTPCache/MediaHTTPCache/.build/arm64-apple-macosx/debug/BasicContainers.build/BasicContainers-Swift.h"
+    requires objc
+}
