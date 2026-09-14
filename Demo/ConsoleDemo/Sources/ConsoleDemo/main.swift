@@ -35,10 +35,12 @@ if CommandLine.arguments.contains("storage-test") {
     exit(0)
 }
 
-/// Small media used by the demo, override with the first CLI argument.
+/// Small media used by the demo, override with the first plain CLI argument.
 let defaultURL = URL(string: "https://media.w3.org/2010/05/sintel/trailer.mp4")!
 let preloadURL = URL(string: "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4")!
-let mediaURL = URL(string: CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : defaultURL.absoluteString)!
+let flags = ["storage-test", "verbose"]
+let mediaArgument = CommandLine.arguments.dropFirst().first { !flags.contains($0) }
+let mediaURL = URL(string: mediaArgument ?? defaultURL.absoluteString)!
 
 func line(_ text: String = "") {
     print(text)
@@ -66,7 +68,9 @@ func fetch(_ url: URL, range: String? = nil) -> (data: Data, status: Int, respon
 
 line("=== MediaHTTPCache Console Demo ===")
 line()
-MediaHTTPCache.logSetConsoleEnabled(true); MediaHTTPCache.logSetRecordEnabled(true)
+// Pass "verbose" to see the framework log stream.
+let verbose = CommandLine.arguments.contains("verbose")
+MediaHTTPCache.logSetConsoleEnabled(verbose)
 do {
     try MediaHTTPCache.proxyStart()
     line("[1] proxy started : \(MediaHTTPCache.proxyIsRunning)")

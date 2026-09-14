@@ -80,12 +80,21 @@ public enum PathStore {
         path.hasPrefix(basePath)
     }
 
+    /// Paths are normalized so `absolutePath(relativePath(p)) == p` for every
+    /// stored path - segment and merged-file paths must compare equal.
     static func relativePath(_ path: String) -> String {
-        isAbsolutePath(path) ? String(path.dropFirst(basePath.count)) : path
+        guard isAbsolutePath(path) else { return path }
+        var remainder = String(path.dropFirst(basePath.count))
+        while remainder.hasPrefix("/") { remainder.removeFirst() }
+        return remainder
     }
 
     static func absolutePath(_ path: String) -> String {
-        isRelativePath(path) ? basePath + "/" + path : path
+        guard isRelativePath(path) else { return path }
+        let base = basePath.hasSuffix("/") ? String(basePath.dropLast()) : basePath
+        var remainder = path
+        while remainder.hasPrefix("/") { remainder.removeFirst() }
+        return base + "/" + remainder
     }
 
     // MARK: - File Operations

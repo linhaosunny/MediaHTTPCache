@@ -207,18 +207,13 @@ final class ProxyHTTPHandler: ChannelInboundHandler {
     /// Pulls one chunk from the reader, writes it and schedules itself from
     /// the write completion - a simple back-pressure friendly loop.
     private func pumpStream(context: ChannelHandlerContext, stream: ActiveStream) {
-        Log.shared.log(.streamResponse,
-                       "Pump enter sentHead=\(stream.sentHead) writing=\(stream.isWriting) done=\(stream.isDone) active=\(context.channel.isActive) writable=\(context.channel.isWritable)")
         guard stream.sentHead, !stream.isWriting, !stream.isDone else { return }
-        guard context.channel.isActive, !context.channel.isWritable else {
-            // Socket buffer full - resume once the peer drained it.
-            if !context.channel.isWritable {
-                stream.waitingForDrain = true
-            }
+        guard context.channel.isActive, context.channel.isWritable else {
+            // Socket buffer full or closed - resume once the peer drained it.
+            stream.waitingForDrain = true
             return
         }
         let data = stream.reader.read(1024 * 1024)
-        Log.shared.log(.streamResponse, "Pump read \(data.count) bytes, readerFinished=\(stream.reader.isFinished)")
         if data.isEmpty {
             if stream.reader.isFinished {
                 finishStream(context: context, stream: stream)
@@ -259,6 +254,8 @@ final class ProxyHTTPHandler: ChannelInboundHandler {
             self.stream = nil
         }
         context.writeAndFlush(wrapOutboundOut(.end(nil)), promise: nil)
+        // Allow the next keep-alive request on this connection.
+        sentResponse = false
     }
 
     // MARK: - Simple Responses
@@ -281,6 +278,8 @@ final class ProxyHTTPHandler: ChannelInboundHandler {
             context.write(wrapOutboundOut(.body(.byteBuffer(buffer))), promise: nil)
         }
         context.writeAndFlush(wrapOutboundOut(.end(nil)), promise: nil)
+        // Allow the next keep-alive request on this connection.
+        sentResponse = false
     }
 
     // MARK: - Utilities

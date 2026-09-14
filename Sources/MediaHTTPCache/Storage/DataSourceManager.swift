@@ -136,7 +136,7 @@ final class DataSourceManager {
                     isPrepared = true
                     shouldPrepare = true
                 }
-                if let response, !calledReceiveResponse {
+                if response != nil, !calledReceiveResponse {
                     calledReceiveResponse = true
                     shouldRespond = true
                 }
