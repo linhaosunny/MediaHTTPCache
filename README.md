@@ -22,8 +22,9 @@ dependencies: [
 ```swift
 import MediaHTTPCache
 
-// 启动本地代理（建议在 AppDelegate 中）
-try MediaHTTPCache.proxyStart()
+// 启动本地代理（建议在 AppDelegate 中）。异步绑定端口，不阻塞主线程；
+// 如需感知启动结果可传入 completion。
+MediaHTTPCache.proxyStart()
 
 // 播放器改用代理 URL，自动边播边缓存
 let url = MediaHTTPCache.proxyURL(for: originalURL)
@@ -37,7 +38,7 @@ let lanURL = MediaHTTPCache.proxyURL(for: originalURL, bindToLocalhost: false)
 
 | KTVHTTPCache (OC) | MediaHTTPCache (Swift) |
 |---|---|
-| `proxyStart:` / `proxyStop` | `proxyStart() throws` / `proxyStop()` |
+| `proxyStart:` / `proxyStop` | `proxyStart(completion:)`（异步，不阻塞主线程）/ `proxyStop()` |
 | `proxySetPort:` / `proxyIsRunning` | `proxySetPort(_:)` / `proxyIsRunning` |
 | `proxyURLWithOriginalURL:` | `proxyURL(for:)` / `proxyURL(for:bindToLocalhost:)` |
 | `cacheCompleteFileURLWithURL:` | `cacheCompleteFileURL(for:)` |

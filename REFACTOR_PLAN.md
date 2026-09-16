@@ -41,7 +41,7 @@ JSON 元数据持久化。
 
 | Objective-C | Swift | 说明 |
 |---|---|---|
-| `KTVHTTPCache` (+类方法前缀分组) | `enum MediaHTTPCache`（静态门面） | 无实例、无前缀，按 proxy/cache/encode/download/log 分组 |
+| `KTVHTTPCache` (+类方法前缀分组) | `enum MediaHTTPCache`（静态门面） | 无实例、无前缀，按 proxy/cache/encode/download/log 分组；`proxyStart` 为异步启动（NIO 绑定在内部队列执行，不阻塞主线程） |
 | `KTVHCError` | `enum CacheError: Error, @objc` 兼容 code | 错误码语义保留（exception/磁盘不足/响应类/状态码/类型/长度） |
 | `KTVHCRange`（C struct + 函数） | `struct ByteRange` | `NotFound = .max`、`full/invalid/zero` 静态成员、`length` 计算属性、header 解析/生成方法 |
 | `KTVHCLog`（宏） | `final class Log` + `logCategory` 枚举开关 | 去宏改方法；控制台/文件双开关、URL→错误表 |

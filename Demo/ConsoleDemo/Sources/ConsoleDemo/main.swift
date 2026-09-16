@@ -71,13 +71,18 @@ line()
 // Pass "verbose" to see the framework log stream.
 let verbose = CommandLine.arguments.contains("verbose")
 MediaHTTPCache.logSetConsoleEnabled(verbose)
-do {
-    try MediaHTTPCache.proxyStart()
-    line("[1] proxy started : \(MediaHTTPCache.proxyIsRunning)")
-} catch {
-    line("[1] proxy start failed : \(error)")
+var startError: Error?
+MediaHTTPCache.proxyStart { error in startError = error }
+var waited = 0.0
+while !MediaHTTPCache.proxyIsRunning && startError == nil && waited < 10.0 {
+    usleep(100_000)
+    waited += 0.1
+}
+if let startError {
+    line("[1] proxy start failed : \(startError)")
     exit(1)
 }
+line("[1] proxy started : \(MediaHTTPCache.proxyIsRunning)")
 let proxyURL = MediaHTTPCache.proxyURL(for: mediaURL)
 line("    original : \(mediaURL)")
 line("    proxy    : \(proxyURL)")

@@ -17,9 +17,13 @@ public enum MediaHTTPCache {
 
     // MARK: - Proxy
 
-    /// Starts the local proxy server. Throws when the port cannot be bound.
-    public static func proxyStart() throws {
-        try ProxyServer.shared.start()
+    /// Starts the local proxy server asynchronously. Never blocks the calling
+    /// thread (safe on the main thread during app launch); the NIO bind runs
+    /// on an internal queue and the outcome is reported via `completion`.
+    /// Returns `false` when the server is already running.
+    @discardableResult
+    public static func proxyStart(completion: ((Error?) -> Void)? = nil) -> Bool {
+        ProxyServer.shared.start(completion: completion)
     }
 
     /// Stops the local proxy server.

@@ -33,6 +33,7 @@ final class ProxyServer {
     // MARK: - State
 
     private let stateLock = NSLock()
+    private let startQueue = DispatchQueue(label: "MediaHTTPCache.server.start")
     private var wantsRunning = false
     private var desiredPort: UInt16 = 0
     private var group: MultiThreadedEventLoopGroup?
@@ -73,12 +74,30 @@ final class ProxyServer {
         return UInt16(localAddress.port ?? 0)
     }
 
-    /// Starts the proxy server.
-    func start() throws {
+    /// Starts the proxy server. The NIO bind runs on an internal queue so the
+    /// calling thread (typically the main thread during app launch) never
+    /// blocks; the outcome is reported through `completion`.
+    /// Returns `false` when the server is already running.
+    @discardableResult
+    func start(completion: ((Error?) -> Void)? = nil) -> Bool {
         stateLock.lock()
+        guard serverChannel == nil else {
+            stateLock.unlock()
+            completion?(nil)
+            return false
+        }
         wantsRunning = true
         stateLock.unlock()
-        try startInternal()
+        startQueue.async { [weak self] in
+            guard let self else { return }
+            do {
+                try self.startInternal()
+                completion?(nil)
+            } catch {
+                completion?(error)
+            }
+        }
+        return true
     }
 
     /// Stops the proxy server. Call `start()` to bring it back.
